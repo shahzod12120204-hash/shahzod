@@ -1,0 +1,137 @@
+@font-face {
+  font-family: "Bellfort Bold";
+  src: url("../fonts/Bellfort Bold.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+:root {
+  --color-beige: #fff0e1;
+  --color-brown: #251607;
+  --color-pink: #e69aa4;
+  --color-gray: #aeaeae;
+}
+
+* {
+  font-family: "Bellfort Bold", sans-serif;
+}
+
+body {
+  background-color: var(--color-beige);
+  background-image: url("../img/bg-1.png");
+  background-position: center;
+  background-size: cover;
+  color: var(--color-brown);
+}
+
+body.theme-capital {
+  background-image: url("../img/bg-2.png");
+  color: var(--color-pink);
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+section {
+  padding: clamp(1.875rem, 1.317rem + 2.29vw, 3.75rem) 0;
+}
+
+.container {
+  max-width: 1600px;
+  width: 95%;
+  margin: 0 auto;
+  padding: 0 15px;
+  &.max {
+    max-width: 2000px;
+    width: 100%;
+    padding: 0;
+  }
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 0;
+
+  a {
+    font-size: 36px;
+  }
+}
+.soc {
+  display: flex;
+  gap: 10px;
+}
+.title {
+  font-size: clamp(6.875rem, -1.47rem + 35.88vw, 36.25rem);
+  line-height: 0.6;
+  margin-bottom: 100px;
+}
+.hero-text {
+  font-size: 25px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+.hero-box {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 30px;
+  p {
+    font-size: 30px;
+    font-weight: 600;
+  }
+
+  .meet-left {
+    max-width: 600px;
+  }
+
+  img {
+    filter: sepia(45%);
+  }
+}
+h2 {
+    font-size: clamp(2.813rem, -1.002rem + 15.65vw, 15.625rem);
+  }p {
+    padding-top: 50px;
+    text-align: right;
+    max-width: 600px;
+    margin-left: auto;
+    margin-bottom: 25px;
+  }
+.meet-right {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  
+
+  
+
+  /* img {
+    
+    &:last-child {
+      margin-top: 25px;
+    }
+  } */
+}
+
+.plans-card {  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  grid-auto-columns: 1fr;
+  gap: 0px 0px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    ". . ."
+    ". . .";
+}
+
+.plans-card{
+  border: 2px solid black;
+}
